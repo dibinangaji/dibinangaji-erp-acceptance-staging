@@ -1,1 +1,1 @@
-import{o as e}from"./jsx-runtime-BSjbPcZn.js";var t=e(`chevron-right`,[[`path`,{d:`m9 18 6-6-6-6`,key:`mthhwq`}]]);export{t};
+import{o as e}from"./jsx-runtime-BSjbPcZn-candidate.js";var t=e(`chevron-right`,[[`path`,{d:`m9 18 6-6-6-6`,key:`mthhwq`}]]);export{t};
