@@ -1,0 +1,1 @@
+import{a as e}from"./jsx-runtime-puParuwn.js";import{t}from"./direct-operation-intent-Dg0_N3wo.js";var n=(t,n)=>e(t,n),r=e=>n(`scholarships/overview`,{token:e}),i=(e,n)=>t(`scholarships/create`,{token:e,values:n}),a=(e,n)=>t(`scholarships/review`,{token:e,values:n,confirm:!0}),o=(e,t)=>n(`scholarships/document`,{token:e,id:t});export{a as i,o as n,r,i as t};
