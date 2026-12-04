@@ -1,1 +1,0 @@
-import{a as e}from"./jsx-runtime-CVZHKAGr.js";import{t}from"./direct-operation-intent-CLTtb_JS.js";var n=(t,n)=>e(t,n),r=e=>n(`withdrawals/overview`,{token:e}),i=(e,n)=>t(`withdrawals/create`,{token:e,values:n}),a=(e,n)=>t(`withdrawals/process`,{token:e,values:n,confirm:!0});export{r as n,a as r,i as t};

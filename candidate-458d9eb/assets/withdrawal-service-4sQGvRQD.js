@@ -1,1 +1,0 @@
-import{a as e}from"./jsx-runtime-9wfWhzYE.js";import{t}from"./direct-operation-intent-DIhvr9JO.js";var n=(t,n)=>e(t,n),r=e=>n(`withdrawals/overview`,{token:e}),i=(e,n)=>t(`withdrawals/create`,{token:e,values:n}),a=(e,n)=>t(`withdrawals/process`,{token:e,values:n,confirm:!0});export{r as n,a as r,i as t};
